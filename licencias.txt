@@ -1,5 +1,6 @@
 # Suscripciones a voz + traductor del visor de Lane.
 # <md5 de lane-chatvoz:+UUID del avatar>  <vence AAAA-MM-DD>. Borrar una linea = cortar.
+cobrador 0517ceb4-e31c-41b5-8771-6199349d3825 animastore
 plan 7 200
 plan 14 400
 plan 30 800
