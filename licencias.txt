@@ -1,3 +1,4 @@
 # Licencias de prueba del visor de Lane (chat a voz + traductor).
 # Formato: <md5 del codigo>  <vence AAAA-MM-DD>
 # Los nombres NO van aca (lista privada en la PC de Lane). Borrar una linea = cortar esa licencia.
+precio 200
